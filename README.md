@@ -9,6 +9,10 @@ The goal of this project is to test a simpler and smarter middle ground: **using
 Before jumping into the results, I would like to give credit to **ChatGPT** for helping me write and debug the code, boosting my productivity, and making it possible to tackle a project like this smoothly. I am also very thankful to the writers of various **Medium blogs** on LLM fine-tuning and LoRA—reading those articles helped me properly understand the concepts and workflow behind this project.
 
 ---
+
+For the step-by-step notebook breakdown and Colab links, check out [NOTEBOOKS_REPORT.md](/notebooks_report.md).
+
+---
 ## Results/Analysis
 ## Performance Comparison
 

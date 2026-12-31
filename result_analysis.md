@@ -1,11 +1,16 @@
-# One Brain, Many Hats: Final Results & Analysis
+# One Brain, Many Hats:
+## Problem Statement
+
+Training a separate large language model (LLM) for every single task—like Math, SQL, and Event Extraction—takes too much memory, compute, and money. On the other hand, using a single base model or training one "mixed" adapter on all tasks at once often hurts performance because the tasks can interfere with each other. 
+
+The goal of this project is to test a simpler and smarter middle ground: **using one base model (`Qwen 2.5-3B`) with multiple lightweight specialist LoRA adapters ("hats") and a fast router** that automatically picks the right hat for each user query—giving us better accuracy without the cost of running multiple big models.
 
 ## Credits
 Before jumping into the results, I would like to give credit to **ChatGPT** for helping me write and debug the code, boosting my productivity, and making it possible to tackle a project like this smoothly. I am also very thankful to the writers of various **Medium blogs** on LLM fine-tuning and LoRA—reading those articles helped me properly understand the concepts and workflow behind this project.
 
 ---
-
-## Performance Comparison (Accuracy & Scores)
+## Results/Analysis
+## Performance Comparison
 
 Across all three tasks—**Math**, **SQL**, and **Event Extraction**—the **Specialized LoRA (with Router)** clearly outperformed both the Base Model and the Mixed LoRA. In Math and Event Extraction, the scores followed a clean progression (`Base < Mixed < Specialist`), while in SQL, the Mixed LoRA dipped slightly below the Base Model before the Specialist LoRA pushed it well ahead.
 
